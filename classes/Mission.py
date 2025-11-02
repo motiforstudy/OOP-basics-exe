@@ -1,4 +1,4 @@
-from Agent import Agent
+
 
 
 class Mission:
@@ -8,10 +8,9 @@ class Mission:
         self.assigned_agent = None
 
 
-    def assign(self):
-        agent_1 = Agent("moti", 24)
-        self.assigned_agent = agent_1
+    def assign(self, agent):
+        self.assigned_agent = agent
 
 
     def brief (self):
-        print(f"Mission: {self.mission_name}, Target {self.target_location}, Agent: {self.assigned_agent.code_name} ")
+        print(f"Mission: {self.mission_name}, Target: {self.target_location}, Agent: {self.assigned_agent.code_name} ")
